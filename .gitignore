@@ -30,3 +30,12 @@ Ultralytics/
 # Arquivos temporários
 *.pickle
 *.pkl
+
+# Projeto Final — dataset extraído e artefatos locais
+Desafio Final/data/
+Desafio Final/yolo_dataset/
+Desafio Final/aircraft_dataset/
+Desafio Final/aircraft_defect_v2/
+Desafio Final/archive.zip
+Desafio Final/Aircraft Surface Defect Detection.v3-version-i.yolov11.zip
+Desafio Final/Aircraft Defect Detection.v2i.yolov11.zip
